@@ -1,0 +1,14 @@
+{
+  "name": "tebe-backend",
+  "version": "1.0.0",
+  "description": "Minimal backend API for Tebe mobile app, matching openapi.yaml.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.4",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
